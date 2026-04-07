@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Host - Publier un Produit</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js.js"></script>
+</head>
+<body>
+    <header>
+        <h1>MADA-FUCK</h1>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="">Admin</a></li>
+        </ul>
+    </header>
+    <main>
+        <div id="login-section" class="login-form">
+            <h2>Authentification</h2>
+            <form id="login-form">
+                <label for="username">Nom d'utilisateur:</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="phone">Numéro de téléphone:</label>
+                <input type="tel" id="phone" name="phone" placeholder="261XXXXXXXXX" required>
+
+                <label for="password">Mot de passe:</label>
+                <input type="password" id="password" name="password" required>
+
+                <button type="submit">Se connecter</button>
+            </form>
+        </div>
+        <div id="publish-section" class="presentation" style="display: none;">
+            <h2>Publier un Produit</h2>
+            <p>Remplissez le formulaire ci-dessous pour publier votre produit sur la plateforme.</p>
+        </div>
+        <form id="publish-form" class="publish-form" style="display: none;">
+            <label for="seller-name">Nom du Vendeur:</label>
+            <input type="text" id="seller-name" name="seller-name" required>
+
+            <label for="location">Localisation:</label>
+            <select id="location" name="location" required>
+                <option value="">Sélectionnez une ville</option>
+                <option value="Tana">Tana</option>
+                <option value="Majunga">Majunga</option>
+                <option value="Tamatave">Tamatave</option>
+                <option value="Antsiranana">Antsiranana</option>
+                <option value="Toliara">Toliara</option>
+                <option value="Fianaratsoa">Fianaratsoa</option>
+                <option value="Ambohipo">Ambohipo</option>
+            </select>
+
+            <label for="product-description">Description du Produit:</label>
+            <textarea id="product-description" name="product-description" required></textarea>
+
+            <label for="whatsapp">Numéro WhatsApp:</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="261XXXXXXXXX" required>
+
+            <label for="product-image">Image du Produit:</label>
+            <input type="file" id="product-image" name="product-image" accept="image/*" required>
+
+            <button type="submit">Publier le Produit</button>
+        </form>
+    </main>
+    <footer>
+        <h4>Réseaux sociaux</h4>
+        <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
